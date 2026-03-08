@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الصيغة الأولية والصيغة الجزيئية - الصف العاشر</title>
+
+  <style>
+    *{
+      box-sizing:border-box;
+      margin:0;
+      padding:0;
+    }
+
+    body{
+      font-family:Tahoma, Arial, sans-serif;
+      direction:rtl;
+      background:linear-gradient(180deg,#fcfbff,#f7fbff);
+      color:#1f2937;
+      line-height:1.9;
+    }
+
+    header{
+      background:linear-gradient(135deg,#c4b5fd,#f5d0fe,#bfdbfe);
+      text-align:center;
+      padding:30px 16px;
+    }
+
+    header h1{
+      color:#5b21b6;
+      font-size:34px;
+      margin-bottom:10px;
+    }
+
+    header p{
+      color:#334155;
+      font-size:18px;
+    }
+
+    .container{
+      max-width:1000px;
+      margin:auto;
+      padding:20px 14px 40px;
+    }
+
+    .card{
+      background:#fff;
+      border-radius:24px;
+      box-shadow:0 10px 24px rgba(0,0,0,.08);
+      padding:22px 18px;
+      margin:18px 0;
+    }
+
+    h2{
+      color:#6d28d9;
+      text-align:center;
+      margin-bottom:14px;
+      font-size:28px;
+    }
+
+    .note{
+      background:#fce7f3;
+      color:#7c2d12;
+      padding:14px;
+      border-radius:16px;
+      font-weight:bold;
+      margin-bottom:14px;
+    }
+
+    .steps{
+      background:#f8fafc;
+      border:1px dashed #cbd5e1;
+      border-radius:16px;
+      padding:14px;
+      margin-top:12px;
+      font-size:18px;
+    }
+
+    .grid2{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:12px;
+    }
+
+    .grid3{
+      display:grid;
+      grid-template-columns:1fr 1fr 1fr;
+      gap:12px;
+    }
+
+    label{
+      font-weight:bold;
+      display:block;
+      margin-bottom:4px;
+      color:#334155;
+    }
+
+    input, select{
+      width:100%;
+      padding:12px;
+      border-radius:12px;
+      border:1px solid #cbd5e1;
+      font-size:17px;
+      background:#fff;
+    }
+
+    button{
+      width:100%;
+      padding:14px;
+      border:none;
+      border-radius:16px;
+      background:#bfdbfe;
+      color:#4c1d95;
+      font-size:20px;
+      font-weight:bold;
+      cursor:pointer;
+      margin-top:12px;
+      transition:.2s;
+    }
+
+    button:hover{
+      background:#c4b5fd;
+    }
+
+    .result{
+      margin-top:14px;
+      font-size:24px;
+      font-weight:bold;
+      color:#065f46;
+      text-align:center;
+      min-height:34px;
+    }
+
+    .question{
+      font-size:23px;
+      text-align:center;
+      font-weight:bold;
+      margin:12px 0;
+      color:#1e293b;
+    }
+
+    .options{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:10px;
+      margin-top:10px;
+    }
+
+    .score{
+      display:inline-block;
+      background:#d9f99d;
+      color:#365314;
+      padding:10px 14px;
+      border-radius:14px;
+      font-size:18px;
+      font-weight:bold;
+      margin-bottom:12px;
+    }
+
+    .table-like{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:10px;
+      font-size:17px;
+    }
+
+    .table-like td, .table-like th{
+      border:1px solid #d8b4fe;
+      padding:8px;
+      text-align:center;
+    }
+
+    .table-like th{
+      background:#faf5ff;
+      color:#6b21a8;
+    }
+
+    footer{
+      text-align:center;
+      background:#c4b5fd;
+      padding:20px;
+      color:#312e81;
+      margin-top:25px;
+    }
+
+    @media (max-width:700px){
+      .grid2, .grid3, .options{
+        grid-template-columns:1fr;
+      }
+
+      header h1{
+        font-size:28px;
+      }
+
+      h2{
+        font-size:23px;
+      }
+
+      .question{
+        font-size:20px;
+      }
+
+      .steps, .note{
+        font-size:16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>درس الصيغة الأولية والصيغة الجزيئية</h1>
+    <p>كيمياء الصف العاشر - تدريب تفاعلي مع خطوات الحل</p>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+      <h2>شرح مبسط</h2>
+      <div class="note">
+        <b>الصيغة الأولية</b> هي أبسط نسبة عددية صحيحة بين ذرات العناصر في المركب.<br>
+        <b>الصيغة الجزيئية</b> تبين العدد الحقيقي لذرات كل عنصر في الجزيء.
+      </div>
+
+      <div class="steps">
+        <b>خطوات إيجاد الصيغة الأولية:</b><br>
+        1) نحسب عدد مولات كل عنصر = الكتلة ÷ الكتلة الذرية.<br>
+        2) نقسم جميع المولات على أصغر عدد مولات.<br>
+        3) نحصل على أبسط نسبة صحيحة.<br><br>
+
+        <b>خطوات إيجاد الصيغة الجزيئية:</b><br>
+        1) نحسب كتلة الصيغة الأولية.<br>
+        2) نقسم الكتلة المولية للمركب على كتلة الصيغة الأولية.<br>
+        3) نضرب رموز الصيغة الأولية في الناتج.
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>حاسبة الصيغة الأولية</h2>
+      <div class="note">
+        أدخلي رمزي عنصرين وكتلتيهما، وسيحسب الموقع الصيغة الأولية <b>مع خطوات الحل</b>.
+      </div>
+
+      <div class="grid2">
+        <div>
+          <label>رمز العنصر الأول</label>
+          <input id="el1" type="text" placeholder="مثل Na أو C">
+        </div>
+        <div>
+          <label>كتلة العنصر الأول</label>
+          <input id="m1" type="number" step="any" placeholder="مثل 2.3">
+        </div>
+        <div>
+          <label>رمز العنصر الثاني</label>
+          <input id="el2" type="text" placeholder="مثل Br أو H">
+        </div>
+        <div>
+          <label>كتلة العنصر الثاني</label>
+          <input id="m2" type="number" step="any" placeholder="مثل 8">
+        </div>
+      </div>
+
+      <button onclick="calcEmpirical()">احسبي الصيغة الأولية</button>
+      <div class="result" id="empiricalResult"></div>
+      <div class="steps" id="empiricalExplain"></div>
+    </div>
+
+    <div class="card">
+      <h2>حاسبة الصيغة الجزيئية</h2>
+      <div class="note">
+        أدخلي الصيغة الأولية والكتلة المولية للمركب، وسيظهر الحل بنفس ترتيب خطوات منهاجي.
+      </div>
+
+      <div class="grid2">
+        <div>
+          <label>الصيغة الأولية</label>
+          <input id="empFormula" type="text" placeholder="مثل CH أو CH2 أو NaBr">
+        </div>
+        <div>
+          <label>الكتلة المولية للمركب</label>
+          <input id="molarMass" type="number" step="any" placeholder="مثل 26">
+        </div>
+      </div>
+
+      <button onclick="calcMolecular()">احسبي الصيغة الجزيئية</button>
+      <div class="result" id="molecularResult"></div>
+      <div class="steps" id="molecularExplain"></div>
+    </div>
+
+    <div class="card">
+      <h2>لعبة تدريب</h2>
+      <div class="score" id="quizScore">النقاط: 0</div>
+      <div class="question" id="quizQuestion">اضغطي "سؤال جديد"</div>
+      <div class="options" id="quizOptions"></div>
+      <button onclick="newQuizQuestion()">سؤال جديد</button>
+      <div class="result" id="quizResult"></div>
+      <div class="steps" id="quizExplain"></div>
+    </div>
+
+  </div>
+
+  <footer>
+    بالتوفيق يا بطلات الصف العاشر 🌸
+  </footer>
+
+  <script>
+    const atomicMass = {
+      H:1,
+      C:12,
+      O:16,
+      N:14,
+      S:32,
+      Cl:35.5,
+      Na:23,
+      Mg:24,
+      Al:27,
+      Br:80,
+      K:39,
+      Ca:40,
+      Fe:56
+    };
+
+    function normalizeSymbol(sym){
+      sym = sym.trim();
+      if(sym.length === 0) return "";
+      return sym.charAt(0).toUpperCase() + sym.slice(1).toLowerCase();
+    }
+
+    function formatSubscript(formula){
+      return formula.replace(/(\d+)/g, "<sub>$1</sub>");
+    }
+
+    function cleanFormulaPart(element, count){
+      return element + (count === 1 ? "" : count);
+    }
+
+    function calcEmpirical(){
+      const e1 = normalizeSymbol(document.getElementById("el1").value);
+      const e2 = normalizeSymbol(document.getElementById("el2").value);
+      const m1 = Number(document.getElementById("m1").value);
+      const m2 = Number(document.getElementById("m2").value);
+
+      const result = document.getElementById("empiricalResult");
+      const explain = document.getElementById("empiricalExplain");
+
+      if(!atomicMass[e1] || !atomicMass[e2] || !m1 || !m2){
+        result.innerHTML = "أدخلي رموزًا وكتلًا صحيحة.";
+        explain.innerHTML = "";
+        return;
+      }
+
+      const n1 = m1 / atomicMass[e1];
+      const n2 = m2 / atomicMass[e2];
+      const minN = Math.min(n1, n2);
+
+      let r1 = n1 / minN;
+      let r2 = n2 / minN;
+
+      r1 = Math.round(r1 * 100) / 100;
+      r2 = Math.round(r2 * 100) / 100;
+
+      let a = Math.round(r1);
+      let b = Math.round(r2);
+
+      if(Math.abs(r1 - a) > 0.15 || Math.abs(r2 - b) > 0.15){
+        a = Math.round(r1 * 2);
+        b = Math.round(r2 * 2);
+      }
+
+      const formula = cleanFormulaPart(e1, a) + cleanFormulaPart(e2, b);
+
+      result.innerHTML = "الصيغة الأولية: " + formatSubscript(formula);
+
+      explain.innerHTML = `
+        <table class="table-like">
+          <tr>
+            <th>الخطوة</th>
+            <th>${e1}</th>
+            <th>${e2}</th>
+          </tr>
+          <tr>
+            <td>كتلة العنصر</td>
+            <td>${m1}</td>
+            <td>${m2}</td>
+          </tr>
+          <tr>
+            <td>عدد المولات</td>
+            <td>${m1} ÷ ${atomicMass[e1]} = ${n1.toFixed(2)}</td>
+            <td>${m2} ÷ ${atomicMass[e2]} = ${n2.toFixed(2)}</td>
+          </tr>
+          <tr>
+            <td>القسمة على أصغر عدد مولات</td>
+            <td>${n1.toFixed(2)} ÷ ${minN.toFixed(2)} = ${a}</td>
+            <td>${n2.toFixed(2)} ÷ ${minN.toFixed(2)} = ${b}</td>
+          </tr>
+        </table>
+        <br>
+        إذن أبسط نسبة عددية صحيحة هي:
+        <b>${e1} : ${e2} = ${a} : ${b}</b>
+        <br><br>
+        الصيغة الأولية = <b>${formatSubscript(formula)}</b>
+      `;
+    }
+
+    function parseFormula(formula){
+      const regex = /([A-Z][a-z]?)(\d*)/g;
+      let match;
+      const parts = [];
+      while((match = regex.exec(formula)) !== null){
+        parts.push({
+          element: match[1],
+          count: match[2] ? Number(match[2]) : 1
+        });
+      }
+      return parts;
+    }
+
+    function calcMolecular(){
+      const formula = document.getElementById("empFormula").value.trim();
+      const molarMass = Number(document.getElementById("molarMass").value);
+      const result = document.getElementById("molecularResult");
+      const explain = document.getElementById("molecularExplain");
+
+      if(!formula || !molarMass){
+        result.innerHTML = "أدخلي بيانات صحيحة.";
+        explain.innerHTML = "";
+        return;
+      }
+
+      const parts = parseFormula(formula);
+      if(parts.length === 0){
+        result.innerHTML = "الصيغة الأولية غير صحيحة.";
+        explain.innerHTML = "";
+        return;
+      }
+
+      let empiricalMass = 0;
+
+      for(const p of parts){
+        if(!atomicMass[p.element]){
+          result.innerHTML = "يوجد عنصر غير مدعوم حاليًا.";
+          explain.innerHTML = "";
+          return;
+        }
+        empiricalMass += atomicMass[p.element] * p.count;
+      }
+
+      const factorReal = molarMass / empiricalMass;
+      const factor = Math.round(factorReal);
+
+      if(Math.abs(factorReal - factor) > 0.2 || factor < 1){
+        result.innerHTML = "تحققي من القيم المدخلة.";
+        explain.innerHTML = "";
+        return;
+      }
+
+      let molecularFormula = "";
+      for(const p of parts){
+        molecularFormula += cleanFormulaPart(p.element, p.count * factor);
+      }
+
+      result.innerHTML = "الصيغة الجزيئية: " + formatSubscript(molecularFormula);
+
+      explain.innerHTML = `
+        كتلة الصيغة الأولية = <b>${empiricalMass}</b> g/mol
+        <br><br>
+        عدد مرات تكرار الصيغة الأولية =
+        <br>
+        <b>${molarMass} ÷ ${empiricalMass} = ${factor}</b>
+        <br><br>
+        نضرب الصيغة الأولية في ${factor}
+        <br><br>
+        الصيغة الجزيئية = <b>${formatSubscript(molecularFormula)}</b>
+      `;
+    }
+
+    const quizQuestions = [
+      {
+        q: "ما الصيغة الأولية لمركب يتكون من 2.3g من Na و 8g من Br ؟",
+        options: ["NaBr", "Na2Br", "NaBr2", "Na2Br2"],
+        correct: 0,
+        explain: "عدد مولات Na = 2.3÷23 = 0.1 ، وعدد مولات Br = 8÷80 = 0.1 ، إذن النسبة 1 : 1 والصيغة الأولية NaBr."
+      },
+      {
+        q: "إذا كانت الصيغة الأولية CH والكتلة المولية 26 g/mol، فما الصيغة الجزيئية؟",
+        options: ["CH", "C2H2", "C2H4", "CH2"],
+        correct: 1,
+        explain: "كتلة CH = 13 ، 26÷13 = 2 ، إذن الصيغة الجزيئية C2H2."
+      },
+      {
+        q: "ما الصيغة الأولية لمركب كتل عناصره: C = 24g ، H = 4g ؟",
+        options: ["CH", "CH2", "C2H4", "CH4"],
+        correct: 1,
+        explain: "مولات C = 24÷12 = 2 ، مولات H = 4÷1 = 4 ، نقسم على 2 فنحصل على CH2."
+      },
+      {
+        q: "إذا كانت الصيغة الأولية NO2 والكتلة المولية 92 g/mol، فما الصيغة الجزيئية؟",
+        options: ["NO2", "N2O4", "N2O2", "NO"],
+        correct: 1,
+        explain: "كتلة NO2 = 46 ، 92÷46 = 2 ، إذن الصيغة الجزيئية N2O4."
+      },
+      {
+        q: "ما الصيغة الأولية لمركب كتل عناصره: C = 12g ، O = 32g ؟",
+        options: ["CO", "CO2", "C2O", "C2O3"],
+        correct: 1,
+        explain: "مولات C = 1 ، مولات O = 2 ، إذن الصيغة الأولية CO2."
+      },
+      {
+        q: "إذا كانت الصيغة الأولية CH2 والكتلة المولية 56 g/mol، فما الصيغة الجزيئية؟",
+        options: ["CH2", "C2H4", "C3H6", "C4H8"],
+        correct: 3,
+        explain: "كتلة CH2 = 14 ، 56÷14 = 4 ، إذن الصيغة الجزيئية C4H8."
+      }
+    ];
+
+    let quizScore = 0;
+    let currentQuestion = null;
+
+    function newQuizQuestion(){
+      currentQuestion = quizQuestions[Math.floor(Math.random() * quizQuestions.length)];
+      document.getElementById("quizQuestion").innerHTML = currentQuestion.q;
+
+      let html = "";
+      currentQuestion.options.forEach((opt, i) => {
+        html += `<button onclick="checkQuiz(${i})">${formatSubscript(opt)}</button>`;
+      });
+
+      document.getElementById("quizOptions").innerHTML = html;
+      document.getElementById("quizResult").innerHTML = "";
+      document.getElementById("quizExplain").innerHTML = "";
+    }
+
+    function checkQuiz(choice){
+      if(!currentQuestion) return;
+
+      if(choice === currentQuestion.correct){
+        quizScore++;
+        document.getElementById("quizScore").innerHTML = "النقاط: " + quizScore;
+        document.getElementById("quizResult").innerHTML = "إجابة صحيحة 👏";
+      }else{
+        document.getElementById("quizResult").innerHTML = "إجابة غير صحيحة 😢";
+      }
+
+      document.getElementById("quizExplain").innerHTML = currentQuestion.explain;
+    }
+  </script>
+
+</body>
+</html>
